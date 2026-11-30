@@ -11,7 +11,7 @@
 ## Phase 00 - Setup and Tooling
 
 - [x] 01 - Dev Environment
-- [ ] 02 - Git and Collaboration
+- [x] 02 - Git and Collaboration
 
 ## Engineering Principles
 
