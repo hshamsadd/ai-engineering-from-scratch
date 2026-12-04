@@ -12,6 +12,8 @@
 
 - [x] 01 - Dev Environment
 - [x] 02 - Git and Collaboration
+- [x] 03 - GPU Setup and Cloud
+- [x] 04 - APIs and Keys
 
 ## Engineering Principles
 
